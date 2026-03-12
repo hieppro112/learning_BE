@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\IT\\learning_be_web\\be_minimal_api\\create_minimal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6488DE71-752B-524F-4E4B-F6999EB6AC1C}|create_minimal\\create_minimal.csproj|d:\\it\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6488DE71-752B-524F-4E4B-F6999EB6AC1C}|create_minimal\\create_minimal.csproj|solutionrelative:create_minimal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6488DE71-752B-524F-4E4B-F6999EB6AC1C}|create_minimal\\create_minimal.csproj|d:\\it\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\project\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6488DE71-752B-524F-4E4B-F6999EB6AC1C}|create_minimal\\create_minimal.csproj|solutionrelative:create_minimal\\project\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6488DE71-752B-524F-4E4B-F6999EB6AC1C}|create_minimal\\create_minimal.csproj|d:\\it\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\project\\todopatchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6488DE71-752B-524F-4E4B-F6999EB6AC1C}|create_minimal\\create_minimal.csproj|solutionrelative:create_minimal\\project\\todopatchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6488DE71-752B-524F-4E4B-F6999EB6AC1C}|create_minimal\\create_minimal.csproj|d:\\it\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\project\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6488DE71-752B-524F-4E4B-F6999EB6AC1C}|create_minimal\\create_minimal.csproj|solutionrelative:create_minimal\\project\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6488DE71-752B-524F-4E4B-F6999EB6AC1C}|create_minimal\\create_minimal.csproj|d:\\it\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\project\\bookdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6488DE71-752B-524F-4E4B-F6999EB6AC1C}|create_minimal\\create_minimal.csproj|solutionrelative:create_minimal\\project\\bookdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6488DE71-752B-524F-4E4B-F6999EB6AC1C}|create_minimal\\create_minimal.csproj|d:\\it\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\project\\tododb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6488DE71-752B-524F-4E4B-F6999EB6AC1C}|create_minimal\\create_minimal.csproj|solutionrelative:create_minimal\\project\\tododb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "bookDB.cs",
+              "DocumentMoniker": "D:\\IT\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\project\\bookDB.cs",
+              "RelativeDocumentMoniker": "create_minimal\\project\\bookDB.cs",
+              "ToolTip": "D:\\IT\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\project\\bookDB.cs",
+              "RelativeToolTip": "create_minimal\\project\\bookDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T09:44:54.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "book.cs",
+              "DocumentMoniker": "D:\\IT\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\project\\book.cs",
+              "RelativeDocumentMoniker": "create_minimal\\project\\book.cs",
+              "ToolTip": "D:\\IT\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\project\\book.cs",
+              "RelativeToolTip": "create_minimal\\project\\book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T09:39:42.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TodoPatchDto.cs",
+              "DocumentMoniker": "D:\\IT\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\project\\TodoPatchDto.cs",
+              "RelativeDocumentMoniker": "create_minimal\\project\\TodoPatchDto.cs",
+              "ToolTip": "D:\\IT\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\project\\TodoPatchDto.cs",
+              "RelativeToolTip": "create_minimal\\project\\TodoPatchDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T09:27:20.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TodoDB.cs",
+              "DocumentMoniker": "D:\\IT\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\project\\TodoDB.cs",
+              "RelativeDocumentMoniker": "create_minimal\\project\\TodoDB.cs",
+              "ToolTip": "D:\\IT\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\project\\TodoDB.cs",
+              "RelativeToolTip": "create_minimal\\project\\TodoDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T18:10:25.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Todo.cs",
+              "DocumentMoniker": "D:\\IT\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\project\\Todo.cs",
+              "RelativeDocumentMoniker": "create_minimal\\project\\Todo.cs",
+              "ToolTip": "D:\\IT\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\project\\Todo.cs",
+              "RelativeToolTip": "create_minimal\\project\\Todo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T18:09:26.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\IT\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\Program.cs",
+              "RelativeDocumentMoniker": "create_minimal\\Program.cs",
+              "ToolTip": "D:\\IT\\learning_be_web\\be_minimal_api\\create_minimal\\create_minimal\\Program.cs*",
+              "RelativeToolTip": "create_minimal\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T18:03:22.204Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

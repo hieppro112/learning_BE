@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|d:\\it\\learning_be_web\\be_minimal_api\\todoapi_web\\todoapi_web\\todoapi_web.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|solutionrelative:todoapi_web\\todoapi_web.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|d:\\it\\learning_be_web\\be_minimal_api\\todoapi_web\\todoapi_web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|solutionrelative:todoapi_web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|d:\\it\\learning_be_web\\be_minimal_api\\todoapi_web\\todoapi_web\\controllers\\todoitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|solutionrelative:todoapi_web\\controllers\\todoitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|d:\\it\\learning_be_web\\be_minimal_api\\todoapi_web\\todoapi_web\\model\\todocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|solutionrelative:todoapi_web\\model\\todocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|d:\\it\\learning_be_web\\be_minimal_api\\todoapi_web\\todoapi_web\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|solutionrelative:todoapi_web\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|d:\\it\\learning_be_web\\be_minimal_api\\todoapi_web\\todoapi_web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|solutionrelative:todoapi_web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|d:\\it\\learning_be_web\\be_minimal_api\\todoapi_web\\todoapi_web\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|solutionrelative:todoapi_web\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|d:\\it\\learning_be_web\\be_minimal_api\\todoapi_web\\todoapi_web\\model\\todoitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|solutionrelative:todoapi_web\\model\\todoitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|d:\\it\\learning_be_web\\be_minimal_api\\todoapi_web\\todoapi_web\\todoapi_web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{09BD98B2-3EDD-0832-7729-C835228919D5}|todoAPI_web\\todoAPI_web.csproj|solutionrelative:todoapi_web\\todoapi_web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "todoAPI_web\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "todoAPI_web\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-11T17:29:44.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "todoAPI_web.http",
+              "DocumentMoniker": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\todoAPI_web.http",
+              "RelativeDocumentMoniker": "todoAPI_web\\todoAPI_web.http",
+              "ToolTip": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\todoAPI_web.http",
+              "RelativeToolTip": "todoAPI_web\\todoAPI_web.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-03-11T17:26:02.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TodoItemsController.cs",
+              "DocumentMoniker": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\Controllers\\TodoItemsController.cs",
+              "RelativeDocumentMoniker": "todoAPI_web\\Controllers\\TodoItemsController.cs",
+              "ToolTip": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\Controllers\\TodoItemsController.cs",
+              "RelativeToolTip": "todoAPI_web\\Controllers\\TodoItemsController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:46:44.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TodoContext.cs",
+              "DocumentMoniker": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\Model\\TodoContext.cs",
+              "RelativeDocumentMoniker": "todoAPI_web\\Model\\TodoContext.cs",
+              "ToolTip": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\Model\\TodoContext.cs",
+              "RelativeToolTip": "todoAPI_web\\Model\\TodoContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:32:41.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "todoAPI_web\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "todoAPI_web\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:50:36.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\Program.cs",
+              "RelativeDocumentMoniker": "todoAPI_web\\Program.cs",
+              "ToolTip": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\Program.cs",
+              "RelativeToolTip": "todoAPI_web\\Program.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAACkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:14:31.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "todoAPI_web\\WeatherForecast.cs",
+              "ToolTip": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\WeatherForecast.cs",
+              "RelativeToolTip": "todoAPI_web\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:17:18.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TodoItems.cs",
+              "DocumentMoniker": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\Model\\TodoItems.cs",
+              "RelativeDocumentMoniker": "todoAPI_web\\Model\\TodoItems.cs",
+              "ToolTip": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\Model\\TodoItems.cs",
+              "RelativeToolTip": "todoAPI_web\\Model\\TodoItems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:32:06.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "todoAPI_web.csproj",
+              "DocumentMoniker": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\todoAPI_web.csproj",
+              "RelativeDocumentMoniker": "todoAPI_web\\todoAPI_web.csproj",
+              "ToolTip": "D:\\IT\\learning_be_web\\be_minimal_api\\todoAPI_web\\todoAPI_web\\todoAPI_web.csproj",
+              "RelativeToolTip": "todoAPI_web\\todoAPI_web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-11T10:31:24.653Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

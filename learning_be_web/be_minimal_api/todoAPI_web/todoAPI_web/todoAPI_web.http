@@ -1,0 +1,66 @@
+@todoAPI_web_HostAddress = https://localhost:5285
+
+GET {{todoAPI_web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{todoAPI_web_HostAddress}}/weatherforecast
+
+###
+
+POST {{todoAPI_web_HostAddress}}/api/todoitems
+Content-Type: application/json
+
+{
+  "name": "hieppro",
+  "isComplete": true
+}
+
+###
+
+GET {{todoAPI_web_HostAddress}}/weatherforecast
+
+###
+
+GET {{todoAPI_web_HostAddress}}/api/todoitems
+
+###
+
+GET {{todoAPI_web_HostAddress}}/api/todoitems
+
+###
+
+POST {{todoAPI_web_HostAddress}}/api/todoitems
+Content-Type: application/json
+
+{
+  //TodoItem
+}
+
+###
+
+@id=0
+DELETE {{todoAPI_web_HostAddress}}/api/todoitems/{{id}}
+
+###
+
+GET {{todoAPI_web_HostAddress}}/api/todoitems
+
+###
+
+GET {{todoAPI_web_HostAddress}}/weatherforecast
+
+###
+
+GET {{todoAPI_web_HostAddress}}/weatherforecast
+
+###
+
+GET {{todoAPI_web_HostAddress}}/weatherforecast
+
+###
+
+GET {{todoAPI_web_HostAddress}}/api/todoitems
+
+###
